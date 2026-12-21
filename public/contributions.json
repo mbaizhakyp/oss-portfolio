@@ -1,0 +1,396 @@
+{
+  "synced": "2026-12-21T19:53:42.033Z",
+  "prs": [
+    {
+      "number": 1695,
+      "title": "Include thinking tokens in Gemini output cost estimates and usage summaries",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T19:44:01Z",
+      "additions": 16,
+      "deletions": 5,
+      "repository": {
+        "nameWithOwner": "google-gemini/cookbook",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "google-gemini",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/161781182?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 52306,
+      "title": "Expect legacy checkpoint rejection in test_torch_save_load on PyTorch 2.16+",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T18:50:11Z",
+      "additions": 8,
+      "deletions": 1,
+      "repository": {
+        "nameWithOwner": "huggingface/transformers",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "huggingface",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/25720743?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 52305,
+      "title": "Pad mixed-size images in MistralCommonBackend.apply_chat_template",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T18:35:01Z",
+      "additions": 38,
+      "deletions": 6,
+      "repository": {
+        "nameWithOwner": "huggingface/transformers",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "huggingface",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/25720743?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 602,
+      "title": "Reject v15 requests that would silently drop settings or tools without a user turn",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T18:04:59Z",
+      "additions": 85,
+      "deletions": 1,
+      "repository": {
+        "nameWithOwner": "mistralai/mistral-common",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "mistralai",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/132372032?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 4,
+      "title": "Support non-indexed triangle meshes in GLB morph export and animation playback",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T17:25:46Z",
+      "additions": 64,
+      "deletions": 3,
+      "repository": {
+        "nameWithOwner": "facebookresearch/actionmeshv2",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "facebookresearch",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/16943930?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 11380,
+      "title": "test: cover directory and editable installs in pip_install",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T15:59:48Z",
+      "additions": 36,
+      "deletions": 0,
+      "repository": {
+        "nameWithOwner": "python-poetry/poetry",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "python-poetry",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/48722593?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 68484,
+      "title": "doc: fix CLI links for FIPS and test tag filtering",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T15:39:45Z",
+      "additions": 4,
+      "deletions": 4,
+      "repository": {
+        "nameWithOwner": "nodejs/node",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "nodejs",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/9950313?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 10,
+      "title": "docs: settings enabled, official URL primary",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-01T02:57:18Z",
+      "additions": 11,
+      "deletions": 14,
+      "repository": {
+        "nameWithOwner": "Arcce9/BeerChat",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "Arcce9",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/230068115?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 9,
+      "title": "docs: re-narrated walkthrough",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-01T02:32:05Z",
+      "additions": 3,
+      "deletions": 3,
+      "repository": {
+        "nameWithOwner": "Arcce9/BeerChat",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "Arcce9",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/230068115?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 8,
+      "title": "docs: final report sections + narrated walkthrough",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-01T02:18:56Z",
+      "additions": 84,
+      "deletions": 21,
+      "repository": {
+        "nameWithOwner": "Arcce9/BeerChat",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "Arcce9",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/230068115?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 7,
+      "title": "docs: demo video link",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-01T02:00:17Z",
+      "additions": 3,
+      "deletions": 1,
+      "repository": {
+        "nameWithOwner": "Arcce9/BeerChat",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "Arcce9",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/230068115?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 6,
+      "title": "M3: final report, metrics, AI-workflow record, risk/maintenance, retrospective, README v1.0",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-01T01:31:39Z",
+      "additions": 354,
+      "deletions": 5,
+      "repository": {
+        "nameWithOwner": "Arcce9/BeerChat",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "Arcce9",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/230068115?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 5,
+      "title": "M3: web deployment (CD to GitHub Pages), Docker image + compose",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-01T00:39:30Z",
+      "additions": 136,
+      "deletions": 4,
+      "repository": {
+        "nameWithOwner": "Arcce9/BeerChat",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "Arcce9",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/230068115?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 3,
+      "title": "M2: E2E UI tests, status-bar layout fix, CI, QA/security/contributing docs",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-11-02T01:02:53Z",
+      "additions": 6977,
+      "deletions": 40,
+      "repository": {
+        "nameWithOwner": "Arcce9/BeerChat",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "Arcce9",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/230068115?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 2,
+      "title": "M2: security hardening (SEC-1..3) + integration tests",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-11-02T01:02:50Z",
+      "additions": 7659,
+      "deletions": 67,
+      "repository": {
+        "nameWithOwner": "Arcce9/BeerChat",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "Arcce9",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/230068115?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 1,
+      "title": "M2: BC-08 interest ranking, BC-10 chat expiry, test infrastructure",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-11-02T01:02:36Z",
+      "additions": 18566,
+      "deletions": 2477,
+      "repository": {
+        "nameWithOwner": "Arcce9/BeerChat",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "Arcce9",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/230068115?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 60,
+      "title": "Fix login hang: infinite redirect when the user has no role",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-10-27T03:01:47Z",
+      "additions": 51,
+      "deletions": 2,
+      "repository": {
+        "nameWithOwner": "monicadelaine/capstone-design",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "monicadelaine",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/12969635?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 56,
+      "title": "Add seed_demo command for local demo data",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-10-26T05:00:05Z",
+      "additions": 108,
+      "deletions": 0,
+      "repository": {
+        "nameWithOwner": "monicadelaine/capstone-design",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "monicadelaine",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/12969635?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 55,
+      "title": "SECURITY-01: Restrict data access by role, with tests (#43, #49)",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-10-26T04:58:53Z",
+      "additions": 322,
+      "deletions": 23,
+      "repository": {
+        "nameWithOwner": "monicadelaine/capstone-design",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "monicadelaine",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/12969635?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 32,
+      "title": "Make backend/entrypoint.sh executable",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-09-22T19:33:53Z",
+      "additions": 0,
+      "deletions": 0,
+      "repository": {
+        "nameWithOwner": "monicadelaine/capstone-design",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "monicadelaine",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/12969635?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 8,
+      "title": "Add GitHub Project board link to README",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-09-15T20:14:10Z",
+      "additions": 7,
+      "deletions": 0,
+      "repository": {
+        "nameWithOwner": "monicadelaine/capstone-design",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "monicadelaine",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/12969635?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 4,
+      "title": "Port .gitignore, Issue/PR templates, and CI workflow",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-09-09T23:13:20Z",
+      "additions": 181,
+      "deletions": 0,
+      "repository": {
+        "nameWithOwner": "monicadelaine/capstone-design",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "monicadelaine",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/12969635?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 2,
+      "title": "Add stand-up meeting Issue template",
+      "state": "CLOSED",
+      "isDraft": false,
+      "createdAt": "2026-09-03T20:48:17Z",
+      "additions": 22,
+      "deletions": 0,
+      "repository": {
+        "nameWithOwner": "GauravS11112003/Capstone-Design-Manager-Fall-2026-",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "GauravS11112003",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/153964417?s=96&u=b310bfb4195776c6712ae02852ec27e8c51b96d1&v=4"
+        }
+      }
+    }
+  ]
+}
