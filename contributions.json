@@ -1,6 +1,380 @@
 {
-  "synced": "2026-12-21T19:54:27.279Z",
+  "synced": "2026-12-22T02:08:02.119Z",
   "prs": [
+    {
+      "number": 7454,
+      "title": "types: accept numeric HTTP status codes in reply serialization helpers",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T02:03:48Z",
+      "additions": 8,
+      "deletions": 3,
+      "repository": {
+        "nameWithOwner": "fastify/fastify",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "fastify",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/24939410?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 2602,
+      "title": "fix(ai): skip embedding calls canceled before the adapter starts",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T01:53:49Z",
+      "additions": 53,
+      "deletions": 1,
+      "repository": {
+        "nameWithOwner": "TanStack/ai",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "TanStack",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/72518640?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 12683,
+      "title": "fix(tooltip): preserve zero labels on doughnut, pie and polar area charts",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T01:09:08Z",
+      "additions": 23,
+      "deletions": 4,
+      "repository": {
+        "nameWithOwner": "chartjs/Chart.js",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "chartjs",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/10342521?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 3744,
+      "title": "pyenv: ignore CDPATH when resolving a relative PYENV_DIR",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T00:08:53Z",
+      "additions": 13,
+      "deletions": 1,
+      "repository": {
+        "nameWithOwner": "pyenv/pyenv",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "pyenv",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/16530698?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 3297,
+      "title": "fix(context): send the requested JSON status when a serializer omits the body",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T00:07:38Z",
+      "additions": 67,
+      "deletions": 6,
+      "repository": {
+        "nameWithOwner": "labstack/echo",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "labstack",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2624634?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 2806,
+      "title": "🐛 fix(install-all): restore snapshots with a byte order mark",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T23:55:24Z",
+      "additions": 20,
+      "deletions": 1,
+      "repository": {
+        "nameWithOwner": "pypa/pipx",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "pypa",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/647025?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 4436,
+      "title": "fix(project-detect): ignore tool dependencies when detecting Python frameworks",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T23:50:57Z",
+      "additions": 106,
+      "deletions": 20,
+      "repository": {
+        "nameWithOwner": "affaan-m/ECC",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "affaan-m",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/124439313?s=96&u=9a9e442dbb6a4a4b9ce24c7548bf9071fef54651&v=4"
+        }
+      }
+    },
+    {
+      "number": 790,
+      "title": "Fix strided AreaDefinition slice bounds and shape",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T23:20:51Z",
+      "additions": 42,
+      "deletions": 20,
+      "repository": {
+        "nameWithOwner": "pytroll/pyresample",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "pytroll",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/13004956?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 1444,
+      "title": "Exclude masked pixels from raster_to_vector polygons",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T23:19:18Z",
+      "additions": 62,
+      "deletions": 7,
+      "repository": {
+        "nameWithOwner": "opengeos/leafmap",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "opengeos",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/129896036?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 1497,
+      "title": "Prevent float16 overflow in MCCLoss on binary masks",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T23:16:21Z",
+      "additions": 16,
+      "deletions": 0,
+      "repository": {
+        "nameWithOwner": "qubvel-org/segmentation_models.pytorch",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "qubvel-org",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/175308387?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 1151,
+      "title": "fix(metrics): honor raster NoData when the other mask is an array or tensor",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T20:39:54Z",
+      "additions": 22,
+      "deletions": 8,
+      "repository": {
+        "nameWithOwner": "opengeos/geoai",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "opengeos",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/129896036?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 585,
+      "title": "FIX Keep literal pipes in model card tables from shifting metric values",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T20:38:56Z",
+      "additions": 15,
+      "deletions": 2,
+      "repository": {
+        "nameWithOwner": "skops-dev/skops",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "skops-dev",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/104910083?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 933,
+      "title": "Fix single-label F1, precision and recall scores on NumPy 2.4",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T20:35:10Z",
+      "additions": 12,
+      "deletions": 4,
+      "repository": {
+        "nameWithOwner": "huggingface/evaluate",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "huggingface",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/25720743?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 256,
+      "title": "Keep valid raster pixels visible when write_png encounters NaN",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T20:30:25Z",
+      "additions": 30,
+      "deletions": 1,
+      "repository": {
+        "nameWithOwner": "python-visualization/branca",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "python-visualization",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/9969242?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 886,
+      "title": "utils: preserve field descriptions for undocumented tool arguments",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T20:28:18Z",
+      "additions": 17,
+      "deletions": 2,
+      "repository": {
+        "nameWithOwner": "ollama/ollama-python",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "ollama",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/151674099?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 654,
+      "title": "Preserve integer column labels in TargetEncoder dictionary hierarchies",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-21T20:22:01Z",
+      "additions": 23,
+      "deletions": 11,
+      "repository": {
+        "nameWithOwner": "scikit-learn-contrib/category_encoders",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "scikit-learn-contrib",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/17349883?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 985,
+      "title": "BUG: Preserve allow_one_dimensional_raster when clip_box expands bounds",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T20:18:32Z",
+      "additions": 21,
+      "deletions": 0,
+      "repository": {
+        "nameWithOwner": "vylor/rioxarray",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "vylor",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/39543515?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 2776,
+      "title": "Preserve SVG entity metadata keys on import",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T20:18:01Z",
+      "additions": 4,
+      "deletions": 2,
+      "repository": {
+        "nameWithOwner": "mikedh/trimesh",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "mikedh",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/1403074?s=96&u=84297fed33627dc09555160efc1b8b69f8dc0ef5&v=4"
+        }
+      }
+    },
+    {
+      "number": 223,
+      "title": "fix: emit valid WKT for empty members of a MultiPolygon",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T20:11:24Z",
+      "additions": 14,
+      "deletions": 1,
+      "repository": {
+        "nameWithOwner": "developmentseed/geojson-pydantic",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "developmentseed",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/92384?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 2425,
+      "title": "Fix HeatMapWithTime start index handling for NumPy arrays",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-21T20:10:47Z",
+      "additions": 10,
+      "deletions": 8,
+      "repository": {
+        "nameWithOwner": "python-visualization/folium",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "python-visualization",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/9969242?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 970,
+      "title": "Fix single timestamps in client-side collection search",
+      "state": "OPEN",
+      "isDraft": true,
+      "createdAt": "2026-12-21T20:08:08Z",
+      "additions": 31,
+      "deletions": 0,
+      "repository": {
+        "nameWithOwner": "stac-utils/pystac-client",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "stac-utils",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/58087398?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 275,
+      "title": "fix: enumerate child tiles on bottom-left grids",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-21T20:07:24Z",
+      "additions": 22,
+      "deletions": 1,
+      "repository": {
+        "nameWithOwner": "developmentseed/morecantile",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "developmentseed",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/92384?s=96&v=4"
+        }
+      }
+    },
     {
       "number": 1695,
       "title": "Include thinking tokens in Gemini output cost estimates and usage summaries",
