@@ -1,6 +1,380 @@
 {
-  "synced": "2026-12-22T02:08:02.119Z",
+  "synced": "2026-12-22T08:50:51.571Z",
   "prs": [
+    {
+      "number": 1306,
+      "title": "tree: keep explicit wildcard handlers in Walk alongside mounted routes",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T08:33:00Z",
+      "additions": 65,
+      "deletions": 17,
+      "repository": {
+        "nameWithOwner": "go-chi/chi",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "go-chi",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/29575368?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 4261,
+      "title": "fix(benchmarks): honor custom answer instructions in HellaSwag, LogiQA and MathQA batches",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T08:30:34Z",
+      "additions": 58,
+      "deletions": 6,
+      "repository": {
+        "nameWithOwner": "confident-ai/deepeval",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "confident-ai",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/130858411?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 3694,
+      "title": "Let current request and failure rates fall to zero when traffic stops",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T07:53:31Z",
+      "additions": 145,
+      "deletions": 26,
+      "repository": {
+        "nameWithOwner": "locustio/locust",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "locustio",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/2641063?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 9495,
+      "title": "fix(language-service): complete YAML values immediately after the colon",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T07:42:34Z",
+      "additions": 118,
+      "deletions": 3,
+      "repository": {
+        "nameWithOwner": "mermaid-js/mermaid",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "mermaid-js",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/57169982?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 3311,
+      "title": "fix(metrics): honor per-input LLMs in batch scoring",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T07:28:55Z",
+      "additions": 68,
+      "deletions": 15,
+      "repository": {
+        "nameWithOwner": "vibrantlabsai/ragas",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "vibrantlabsai",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/122604797?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 2663,
+      "title": "Clear the old expiry when requeuing jobs without a queue TTL",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T06:29:44Z",
+      "additions": 38,
+      "deletions": 6,
+      "repository": {
+        "nameWithOwner": "rq/rq",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "rq",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/35203774?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 4308,
+      "title": "fix: Infer encoding types for pandas RangeIndex columns",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T06:25:41Z",
+      "additions": 22,
+      "deletions": 0,
+      "repository": {
+        "nameWithOwner": "vega/altair",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "vega",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/11796929?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 5719,
+      "title": "fix(query): preserve error tags when undoing an empty cache update",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T06:24:19Z",
+      "additions": 28,
+      "deletions": 4,
+      "repository": {
+        "nameWithOwner": "reduxjs/redux-toolkit",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "reduxjs",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/13142323?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 20786,
+      "title": "middleware: exclude unloaded tools from Anthropic input token estimates",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T05:58:49Z",
+      "additions": 63,
+      "deletions": 1,
+      "repository": {
+        "nameWithOwner": "ollama/ollama",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "ollama",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/151674099?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 20853,
+      "title": "Preserve underscores in variable names after math operators in arbitrary values",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T05:57:23Z",
+      "additions": 25,
+      "deletions": 13,
+      "repository": {
+        "nameWithOwner": "tailwindlabs/tailwindcss",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "tailwindlabs",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/67109815?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 3871,
+      "title": "Keep fractional seconds separate until UTC conversion in fromdateiso8601",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T05:56:54Z",
+      "additions": 35,
+      "deletions": 21,
+      "repository": {
+        "nameWithOwner": "jqlang/jq",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "jqlang",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/104800540?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 34670,
+      "title": "[dagster-duckdb-pandas] Align reordered DataFrame columns on writes to existing tables",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T05:54:40Z",
+      "additions": 44,
+      "deletions": 8,
+      "repository": {
+        "nameWithOwner": "dagster-io/dagster",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "dagster-io",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/40032576?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 11592,
+      "title": "fix(core): preserve response header edits from transformResponse",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T05:26:18Z",
+      "additions": 36,
+      "deletions": 1,
+      "repository": {
+        "nameWithOwner": "axios/axios",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "axios",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/32372333?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 1724,
+      "title": "fix(stdlib): handle empty path lists in path_rm under strict_env",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T05:22:41Z",
+      "additions": 9,
+      "deletions": 2,
+      "repository": {
+        "nameWithOwner": "direnv/direnv",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "direnv",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/13077327?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 8676,
+      "title": "fix(Tooltip): show both values when two rows share a category",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T04:37:41Z",
+      "additions": 44,
+      "deletions": 6,
+      "repository": {
+        "nameWithOwner": "recharts/recharts",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "recharts",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/13690587?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 5630,
+      "title": "fix(markdown): keep query-only links on the current page",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T04:28:19Z",
+      "additions": 23,
+      "deletions": 0,
+      "repository": {
+        "nameWithOwner": "vuejs/vitepress",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "vuejs",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6128107?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 14177,
+      "title": "fix(select): skip omitted fields in mapped setValues updates",
+      "state": "MERGED",
+      "isDraft": false,
+      "createdAt": "2026-12-22T04:26:05Z",
+      "additions": 15,
+      "deletions": 6,
+      "repository": {
+        "nameWithOwner": "react-hook-form/react-hook-form",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "react-hook-form",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/53986236?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 4964,
+      "title": "fix(flan): load all held-in prompts and aggregate exact match",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T03:32:47Z",
+      "additions": 86,
+      "deletions": 67,
+      "repository": {
+        "nameWithOwner": "EleutherAI/lm-evaluation-harness",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "EleutherAI",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/68924597?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 4987,
+      "title": "fix(binding): keep plain byte results independent of the cached request body",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T03:27:46Z",
+      "additions": 32,
+      "deletions": 1,
+      "repository": {
+        "nameWithOwner": "gin-gonic/gin",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "gin-gonic",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/7894478?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 3651,
+      "title": "[Bench] Use the text completion logprobs API in MMLU evaluation",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T03:25:01Z",
+      "additions": 53,
+      "deletions": 9,
+      "repository": {
+        "nameWithOwner": "mlc-ai/mlc-llm",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "mlc-ai",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/106173866?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 4299,
+      "title": "Flush the first partial line with --unbuffered",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T02:22:53Z",
+      "additions": 169,
+      "deletions": 35,
+      "repository": {
+        "nameWithOwner": "sharkdp/bat",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "sharkdp",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/4209276?s=96&u=e6c4022c315b6cbecd5968ec256f4b02885eba41&v=4"
+        }
+      }
+    },
+    {
+      "number": 3264,
+      "title": "fix(store): isolate debugger events for each patch",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T02:13:37Z",
+      "additions": 106,
+      "deletions": 45,
+      "repository": {
+        "nameWithOwner": "vuejs/pinia",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "vuejs",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/6128107?s=96&v=4"
+        }
+      }
+    },
     {
       "number": 7454,
       "title": "types: accept numeric HTTP status codes in reply serialization helpers",
@@ -24,7 +398,7 @@
       "state": "OPEN",
       "isDraft": false,
       "createdAt": "2026-12-22T01:53:49Z",
-      "additions": 53,
+      "additions": 97,
       "deletions": 1,
       "repository": {
         "nameWithOwner": "TanStack/ai",
@@ -174,7 +548,7 @@
     {
       "number": 1151,
       "title": "fix(metrics): honor raster NoData when the other mask is an array or tensor",
-      "state": "OPEN",
+      "state": "MERGED",
       "isDraft": false,
       "createdAt": "2026-12-21T20:39:54Z",
       "additions": 22,
