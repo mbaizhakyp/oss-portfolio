@@ -1,6 +1,74 @@
 {
-  "synced": "2026-12-22T16:43:39.479Z",
+  "synced": "2026-12-22T21:56:25.787Z",
   "prs": [
+    {
+      "number": 4049,
+      "title": "chore(instrumentation-koa): migrate router tests to @koa/router v15 and bundled types",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T17:31:54Z",
+      "additions": 45,
+      "deletions": 104,
+      "repository": {
+        "nameWithOwner": "open-telemetry/opentelemetry-js-contrib",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "open-telemetry",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/49998002?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 79620,
+      "title": "Read Hugging Face Bucket files with ObjectStoragePath",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T16:55:18Z",
+      "additions": 198,
+      "deletions": 3,
+      "repository": {
+        "nameWithOwner": "apache/airflow",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "apache",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/47359?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 9511,
+      "title": "fix(language-service): distinguish dotted YAML keys from nested configuration paths",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T16:47:48Z",
+      "additions": 92,
+      "deletions": 1,
+      "repository": {
+        "nameWithOwner": "mermaid-js/mermaid",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "mermaid-js",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/57169982?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 4048,
+      "title": "fix(instrumentation-koa): preserve route paths for shared and remounted handlers",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-22T16:45:55Z",
+      "additions": 127,
+      "deletions": 8,
+      "repository": {
+        "nameWithOwner": "open-telemetry/opentelemetry-js-contrib",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "open-telemetry",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/49998002?s=96&v=4"
+        }
+      }
+    },
     {
       "number": 9509,
       "title": "fix(language-service): avoid suggesting duplicate YAML configuration keys",
@@ -24,7 +92,7 @@
       "state": "OPEN",
       "isDraft": false,
       "createdAt": "2026-12-22T16:17:49Z",
-      "additions": 60,
+      "additions": 83,
       "deletions": 21,
       "repository": {
         "nameWithOwner": "mermaid-js/mermaid",
@@ -837,7 +905,7 @@
     {
       "number": 985,
       "title": "BUG: Preserve allow_one_dimensional_raster when clip_box expands bounds",
-      "state": "OPEN",
+      "state": "MERGED",
       "isDraft": false,
       "createdAt": "2026-12-21T20:18:32Z",
       "additions": 21,
