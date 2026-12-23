@@ -1,10 +1,27 @@
 {
-  "synced": "2026-12-23T16:35:41.598Z",
+  "synced": "2026-12-23T21:56:05.014Z",
   "prs": [
+    {
+      "number": 68557,
+      "title": "test_runner: fix include-all coverage for ESM URLs",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-23T16:56:58Z",
+      "additions": 33,
+      "deletions": 3,
+      "repository": {
+        "nameWithOwner": "nodejs/node",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "nodejs",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/9950313?s=96&v=4"
+        }
+      }
+    },
     {
       "number": 68556,
       "title": "test_runner: fix include-all coverage for ESM URLs",
-      "state": "OPEN",
+      "state": "CLOSED",
       "isDraft": false,
       "createdAt": "2026-12-23T16:33:42Z",
       "additions": 33,
