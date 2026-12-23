@@ -1,6 +1,23 @@
 {
-  "synced": "2026-12-23T08:51:24.002Z",
+  "synced": "2026-12-23T16:35:41.598Z",
   "prs": [
+    {
+      "number": 68556,
+      "title": "test_runner: fix include-all coverage for ESM URLs",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-23T16:33:42Z",
+      "additions": 33,
+      "deletions": 3,
+      "repository": {
+        "nameWithOwner": "nodejs/node",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "nodejs",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/9950313?s=96&v=4"
+        }
+      }
+    },
     {
       "number": 4049,
       "title": "chore(instrumentation-koa): migrate router tests to @koa/router v15 and bundled types",
@@ -667,7 +684,7 @@
     {
       "number": 12683,
       "title": "fix(tooltip): preserve zero labels on doughnut, pie and polar area charts",
-      "state": "OPEN",
+      "state": "MERGED",
       "isDraft": false,
       "createdAt": "2026-12-22T01:09:08Z",
       "additions": 40,
