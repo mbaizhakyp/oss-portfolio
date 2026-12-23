@@ -1,5 +1,5 @@
 {
-  "synced": "2026-12-22T21:56:25.787Z",
+  "synced": "2026-12-23T02:17:09.882Z",
   "prs": [
     {
       "number": 4049,
@@ -378,7 +378,7 @@
     {
       "number": 5719,
       "title": "fix(query): preserve error tags when undoing an empty cache update",
-      "state": "OPEN",
+      "state": "MERGED",
       "isDraft": false,
       "createdAt": "2026-12-22T06:24:19Z",
       "additions": 28,
@@ -670,8 +670,8 @@
       "state": "OPEN",
       "isDraft": false,
       "createdAt": "2026-12-22T01:09:08Z",
-      "additions": 23,
-      "deletions": 4,
+      "additions": 40,
+      "deletions": 5,
       "repository": {
         "nameWithOwner": "chartjs/Chart.js",
         "visibility": "PUBLIC",
