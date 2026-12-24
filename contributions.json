@@ -1,5 +1,5 @@
 {
-  "synced": "2026-12-24T02:35:55.748Z",
+  "synced": "2026-12-24T10:16:32.614Z",
   "prs": [
     {
       "number": 68557,
@@ -1143,7 +1143,7 @@
     {
       "number": 68484,
       "title": "doc: fix CLI links for FIPS and test tag filtering",
-      "state": "OPEN",
+      "state": "MERGED",
       "isDraft": false,
       "createdAt": "2026-12-21T15:39:45Z",
       "additions": 4,
