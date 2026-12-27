@@ -1,6 +1,40 @@
 {
-  "synced": "2026-12-27T19:43:13.431Z",
+  "synced": "2026-12-27T23:49:19.011Z",
   "prs": [
+    {
+      "number": 14259,
+      "title": "🐞 fix(validation): keep time input bounds independent of daylight saving time",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-27T23:37:00Z",
+      "additions": 31,
+      "deletions": 1,
+      "repository": {
+        "nameWithOwner": "react-hook-form/react-hook-form",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "react-hook-form",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/53986236?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 5749,
+      "title": "docs: show how to send text and FormData with fetchBaseQuery",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-27T23:33:23Z",
+      "additions": 28,
+      "deletions": 23,
+      "repository": {
+        "nameWithOwner": "reduxjs/redux-toolkit",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "reduxjs",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/13142323?s=96&v=4"
+        }
+      }
+    },
     {
       "number": 2512,
       "title": "Pass custom options to Leaflet for LayerGroup and FeatureGroup",
