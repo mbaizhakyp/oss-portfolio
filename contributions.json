@@ -1,10 +1,10 @@
 {
-  "synced": "2026-12-27T14:30:48.518Z",
+  "synced": "2026-12-27T19:43:13.431Z",
   "prs": [
     {
       "number": 2512,
       "title": "Pass custom options to Leaflet for LayerGroup and FeatureGroup",
-      "state": "OPEN",
+      "state": "MERGED",
       "isDraft": false,
       "createdAt": "2026-12-26T22:06:29Z",
       "additions": 16,
@@ -106,7 +106,7 @@
     {
       "number": 2511,
       "title": "Bind tooltips on BoatMarker",
-      "state": "OPEN",
+      "state": "MERGED",
       "isDraft": false,
       "createdAt": "2026-12-26T22:02:38Z",
       "additions": 19,
