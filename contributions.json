@@ -1,6 +1,125 @@
 {
-  "synced": "2026-12-26T20:51:06.787Z",
+  "synced": "2026-12-27T00:42:47.911Z",
   "prs": [
+    {
+      "number": 2512,
+      "title": "Pass custom options to Leaflet for LayerGroup and FeatureGroup",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-26T22:06:29Z",
+      "additions": 16,
+      "deletions": 2,
+      "repository": {
+        "nameWithOwner": "python-visualization/folium",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "python-visualization",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/9969242?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 12783,
+      "title": "fix: keep zero labels in scatter and bubble tooltips",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-26T22:05:35Z",
+      "additions": 21,
+      "deletions": 4,
+      "repository": {
+        "nameWithOwner": "chartjs/Chart.js",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "chartjs",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/10342521?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 1180,
+      "title": "Exclude masked NumPy samples from pansharpening and evaluation",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-26T22:04:41Z",
+      "additions": 54,
+      "deletions": 8,
+      "repository": {
+        "nameWithOwner": "opengeos/geoai",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "opengeos",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/129896036?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 972,
+      "title": "Fix empty Landsat searches in the CQL2 tutorial",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-26T22:04:38Z",
+      "additions": 6,
+      "deletions": 6,
+      "repository": {
+        "nameWithOwner": "stac-utils/pystac-client",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "stac-utils",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/58087398?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 14243,
+      "title": "fix(devtools): isolate panel settings when the id changes",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-26T22:03:34Z",
+      "additions": 15,
+      "deletions": 4,
+      "repository": {
+        "nameWithOwner": "react-hook-form/react-hook-form",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "react-hook-form",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/53986236?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 1290,
+      "title": "[3.x] Keep fractional interval runs that land exactly on end_date",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-26T22:03:08Z",
+      "additions": 36,
+      "deletions": 1,
+      "repository": {
+        "nameWithOwner": "agronholm/apscheduler",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "agronholm",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/130003?s=96&v=4"
+        }
+      }
+    },
+    {
+      "number": 2511,
+      "title": "Bind tooltips on BoatMarker",
+      "state": "OPEN",
+      "isDraft": false,
+      "createdAt": "2026-12-26T22:02:38Z",
+      "additions": 19,
+      "deletions": 2,
+      "repository": {
+        "nameWithOwner": "python-visualization/folium",
+        "visibility": "PUBLIC",
+        "owner": {
+          "login": "python-visualization",
+          "avatarUrl": "https://avatars.githubusercontent.com/u/9969242?s=96&v=4"
+        }
+      }
+    },
     {
       "number": 68557,
       "title": "test_runner: fix include-all coverage for ESM URLs",
