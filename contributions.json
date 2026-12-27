@@ -1,5 +1,5 @@
 {
-  "synced": "2026-12-27T00:42:47.911Z",
+  "synced": "2026-12-27T07:09:45.158Z",
   "prs": [
     {
       "number": 2512,
@@ -582,7 +582,7 @@
     {
       "number": 3871,
       "title": "Keep fractional seconds separate until UTC conversion in fromdateiso8601",
-      "state": "OPEN",
+      "state": "MERGED",
       "isDraft": false,
       "createdAt": "2026-12-22T05:56:54Z",
       "additions": 35,
