@@ -1,5 +1,5 @@
 {
-  "synced": "2026-12-28T06:20:18.937Z",
+  "synced": "2026-12-28T17:44:34.931Z",
   "prs": [
     {
       "number": 14259,
@@ -480,7 +480,7 @@
     {
       "number": 3694,
       "title": "Let current request and failure rates fall to zero when traffic stops",
-      "state": "OPEN",
+      "state": "CLOSED",
       "isDraft": false,
       "createdAt": "2026-12-22T07:53:31Z",
       "additions": 145,
