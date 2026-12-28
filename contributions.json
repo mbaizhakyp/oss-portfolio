@@ -1,10 +1,10 @@
 {
-  "synced": "2026-12-27T23:49:19.011Z",
+  "synced": "2026-12-28T06:20:18.937Z",
   "prs": [
     {
       "number": 14259,
       "title": "🐞 fix(validation): keep time input bounds independent of daylight saving time",
-      "state": "OPEN",
+      "state": "CLOSED",
       "isDraft": false,
       "createdAt": "2026-12-27T23:37:00Z",
       "additions": 31,
