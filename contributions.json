@@ -1,5 +1,5 @@
 {
-  "synced": "2026-12-29T01:51:14.227Z",
+  "synced": "2026-12-29T09:29:48.357Z",
   "prs": [
     {
       "number": 14259,
@@ -55,7 +55,7 @@
     {
       "number": 12783,
       "title": "fix: keep zero labels in scatter and bubble tooltips",
-      "state": "OPEN",
+      "state": "CLOSED",
       "isDraft": false,
       "createdAt": "2026-12-26T22:05:35Z",
       "additions": 21,
