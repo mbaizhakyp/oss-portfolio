@@ -1,5 +1,5 @@
 {
-  "synced": "2027-01-02T03:27:09.946Z",
+  "synced": "2027-01-02T11:26:31.058Z",
   "prs": [
     {
       "number": 14259,
@@ -1109,7 +1109,7 @@
     {
       "number": 2776,
       "title": "Preserve SVG entity metadata keys on import",
-      "state": "OPEN",
+      "state": "MERGED",
       "isDraft": false,
       "createdAt": "2026-12-21T20:18:01Z",
       "additions": 4,
